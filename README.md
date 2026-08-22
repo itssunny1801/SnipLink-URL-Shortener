@@ -62,7 +62,7 @@ The easiest way to run the entire stack (PostgreSQL, Redis, RabbitMQ, API, and W
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/piyush0028/SnipLink.git
+git clone https://github.com/itssunny1801/SnipLink-URL-Shortener.git
 cd SnipLink
 
 # 2. Start all backend services
@@ -94,3 +94,9 @@ npm test
 | GET | `/api/urls` | List user's shortened URLs | Yes |
 | POST | `/api/urls` | Create a new short URL | Yes |
 | GET | `/api/analytics/:id` | Get detailed click stats | Yes |
+
+---
+
+## 📌 Author
+
+Developed by **[sunny kumar]**
